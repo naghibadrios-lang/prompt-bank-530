@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260" role="img" aria-label="لوگوی معاونت آموزش ابتدایی استان آذربایجان شرقی">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="45%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="leafLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#84cc16"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+    <linearGradient id="leafRight" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a3e635"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+    <linearGradient id="greenPage" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#15803d"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    <linearGradient id="redPage" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#991b1b"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Alternating Sun Rays -->
+  <g stroke="url(#goldGrad)" stroke-linecap="butt">
+    <!-- Top Center Long -->
+    <line x1="130" y1="18" x2="130" y2="48" stroke-width="4"/>
+    <!-- Symmetric pairs -->
+    <line x1="118" y1="34" x2="120" y2="49" stroke-width="3.2"/>
+    <line x1="142" y1="34" x2="140" y2="49" stroke-width="3.2"/>
+
+    <line x1="104" y1="24" x2="111" y2="51" stroke-width="3.6"/>
+    <line x1="156" y1="24" x2="149" y2="51" stroke-width="3.6"/>
+
+    <line x1="93" y1="39" x2="101" y2="55" stroke-width="3.2"/>
+    <line x1="167" y1="39" x2="159" y2="55" stroke-width="3.2"/>
+
+    <line x1="77" y1="33" x2="92" y2="59" stroke-width="3.6"/>
+    <line x1="183" y1="33" x2="168" y2="59" stroke-width="3.6"/>
+
+    <line x1="68" y1="49" x2="83" y2="66" stroke-width="3.2"/>
+    <line x1="192" y1="49" x2="177" y2="66" stroke-width="3.2"/>
+
+    <line x1="53" y1="50" x2="75" y2="73" stroke-width="3.6"/>
+    <line x1="207" y1="50" x2="185" y2="73" stroke-width="3.6"/>
+
+    <line x1="48" y1="68" x2="68" y2="82" stroke-width="3.2"/>
+    <line x1="212" y1="68" x2="192" y2="82" stroke-width="3.2"/>
+
+    <line x1="36" y1="74" x2="63" y2="91" stroke-width="3.6"/>
+    <line x1="224" y1="74" x2="197" y2="91" stroke-width="3.6"/>
+
+    <line x1="36" y1="93" x2="59" y2="100" stroke-width="3.2"/>
+    <line x1="224" y1="93" x2="201" y2="100" stroke-width="3.2"/>
+
+    <!-- Horizontal base rays -->
+    <line x1="26" y1="112" x2="57" y2="112" stroke-width="4"/>
+    <line x1="234" y1="112" x2="203" y2="112" stroke-width="4"/>
+  </g>
+
+  <!-- Golden Top Ring -->
+  <path d="M 65 114 A 65 65 0 0 1 195 114" fill="none" stroke="url(#goldGrad)" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Bottom Golden Crescent & Arabesque Swirls -->
+  <path d="M 66 154 A 68 68 0 0 0 194 154" fill="none" stroke="url(#goldGrad)" stroke-width="3.5" stroke-linecap="round"/>
+  <g fill="none" stroke="url(#goldGrad)" stroke-width="1.6" stroke-linecap="round">
+    <path d="M 88 164 C 95 174 108 175 114 167 C 118 162 112 157 107 161"/>
+    <path d="M 172 164 C 165 174 152 175 146 167 C 142 162 148 157 153 161"/>
+  </g>
+
+  <!-- Sprout Stem & Detailed Leaves -->
+  <path d="M 130 128 C 130 112 128 100 118 88" stroke="#15803d" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <path d="M 130 128 C 130 112 132 100 142 88" stroke="#16a34a" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <path d="M 122 95 C 102 92 88 76 91 58 C 108 60 124 75 122 95 Z" fill="url(#leafLeft)"/>
+  <path d="M 138 95 C 158 92 172 76 169 58 C 152 60 136 75 138 95 Z" fill="url(#leafRight)"/>
+  <!-- Leaf Veins -->
+  <path d="M 120 92 Q 108 77 95 63" stroke="#ecfccb" stroke-width="1.1" fill="none" opacity="0.7"/>
+  <path d="M 140 92 Q 152 77 165 63" stroke="#ecfccb" stroke-width="1.1" fill="none" opacity="0.7"/>
+
+  <!-- Open Book: Green Top Wings -->
+  <path d="M 124 158 C 102 136 74 124 48 122 L 52 134 C 76 138 102 146 124 162 Z" fill="url(#greenPage)"/>
+  <path d="M 136 158 C 158 136 186 124 212 122 L 208 134 C 184 138 158 146 136 162 Z" fill="url(#greenPage)"/>
+
+  <!-- Open Book: White Middle Wings -->
+  <path d="M 124 163 C 100 144 70 136 44 136 L 47 146 C 72 146 98 152 124 166 Z" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.7"/>
+  <path d="M 136 163 C 160 144 190 136 216 136 L 213 146 C 188 146 162 152 136 166 Z" fill="#f8fafc" stroke="#cbd5e1" stroke-width="0.7"/>
+
+  <!-- Open Book: Red Lower Wings -->
+  <path d="M 125 167 C 98 152 68 146 42 148 L 46 157 C 70 156 96 160 125 171 Z" fill="url(#redPage)"/>
+  <path d="M 135 167 C 162 152 192 146 218 148 L 214 157 C 190 156 164 160 135 171 Z" fill="url(#redPage)"/>
+
+  <!-- Open Book: Navy Bottom Cover -->
+  <path d="M 126 172 C 98 158 70 154 46 158 L 47 161 C 72 158 98 162 126 175 Z" fill="#0f3554"/>
+  <path d="M 134 172 C 162 158 190 154 214 158 L 213 161 C 188 158 162 162 134 175 Z" fill="#0f3554"/>
+
+  <!-- Downward Golden Pen Nib -->
+  <rect x="123" y="126" width="14" height="6" rx="1.5" fill="url(#goldGrad)" stroke="#78350f" stroke-width="0.8"/>
+  <path d="M 123 132 L 137 132 L 140 146 L 130 172 L 120 146 Z" fill="url(#goldGrad)" stroke="#78350f" stroke-width="1"/>
+  <circle cx="130" cy="148" r="2.2" fill="#451a03"/>
+  <line x1="130" y1="150" x2="130" y2="171" stroke="#451a03" stroke-width="1.2"/>
+
+  <!-- Caption -->
+  <text x="130" y="210" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="16" font-weight="900" fill="#0f2942">معاونت آموزش ابتدایی</text>
+  <line x1="40" y1="229" x2="66" y2="229" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="69" cy="229" r="2.5" fill="#d97706"/>
+  <text x="130" y="233" text-anchor="middle" font-family="Vazirmatn, Tahoma, sans-serif" font-size="11.5" font-weight="700" fill="#1e293b">استان آذربایجان شرقی</text>
+  <circle cx="191" cy="229" r="2.5" fill="#d97706"/>
+  <line x1="194" y1="229" x2="220" y2="229" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round"/>
+</svg>
