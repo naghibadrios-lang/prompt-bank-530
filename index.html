@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1a5f7a" />
+  <title>بانک جامع ۵۳۰ پرامپت کاربردی آموزش و یادگیری ویژه دوره ابتدایی</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png" />
+  <link rel="apple-touch-icon" href="assets/icon-512.png" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <template id="logoTemplate">
+    <img src="assets/logo.svg" alt="لوگوی معاونت آموزش ابتدایی استان آذربایجان شرقی" />
+  </template>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <button type="button" class="brand" data-nav="home">
+        <div class="brand-logo">
+          <img src="assets/logo.svg" alt="لوگو" />
+        </div>
+        <div class="brand-text">
+          <strong>بانک ۵۳۰ پرامپت ابتدایی</strong>
+          <span>معاونت آموزش ابتدایی استان آذربایجان شرقی</span>
+        </div>
+      </button>
+
+      <nav class="nav-links" aria-label="ناوبری اصلی">
+        <button type="button" class="nav-btn active" data-nav="home" data-nav-tab="home">🏠 صفحه اصلی</button>
+        <button type="button" class="nav-btn" data-nav="section" data-sec="1" data-nav-tab="section">📚 ۱۲ فصل</button>
+        <button type="button" class="nav-btn" data-nav="tools" data-nav-tab="tools">🤖 ۱۲۰ ابزار هوش مصنوعی</button>
+        <button type="button" class="nav-btn" data-nav="search" data-nav-tab="search">🔎 جستجو</button>
+        <button type="button" class="nav-btn" data-nav="saved" data-nav-tab="saved">⭐ بانک شخصی</button>
+        <button type="button" class="nav-btn" data-nav="guide" data-nav-tab="guide">🧭 راهنما</button>
+      </nav>
+
+      <div class="topbar-actions">
+        <button type="button" class="icon-btn" id="fontMinusBtn" title="کاهش اندازه قلم">A-</button>
+        <button type="button" class="icon-btn" id="fontPlusBtn" title="افزایش اندازه قلم">A+</button>
+        <button type="button" class="icon-btn" id="themeToggleBtn" title="تغییر تم">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="appMain"></main>
+
+  <nav class="mobile-nav" aria-label="منوی موبایل">
+    <button type="button" class="mobile-nav-btn active" data-nav="home" data-nav-tab="home"><span>🏠</span><span>خانه</span></button>
+    <button type="button" class="mobile-nav-btn" data-nav="section" data-sec="1" data-nav-tab="section"><span>📚</span><span>فصل‌ها</span></button>
+    <button type="button" class="mobile-nav-btn" data-nav="tools" data-nav-tab="tools"><span>🤖</span><span>۱۲۰ ابزار</span></button>
+    <button type="button" class="mobile-nav-btn" data-nav="search" data-nav-tab="search"><span>🔎</span><span>جستجو</span></button>
+    <button type="button" class="mobile-nav-btn" data-nav="saved" data-nav-tab="saved"><span>⭐</span><span>شخصی</span></button>
+  </nav>
+
+  <!-- Customizer Modal -->
+  <div class="modal-backdrop" id="customizerModal" role="dialog" aria-modal="true" aria-labelledby="custModalTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="custModalTitle">✨ شخصی‌سازی پرامپت برای کلاس شما</h3>
+        <button type="button" class="icon-btn" id="custCloseBtn" aria-label="بستن">✕</button>
+      </div>
+      <div class="form-grid">
+        <div class="field">
+          <label for="custGrade">پایه تحصیلی</label>
+          <select id="custGrade">
+            <option value="">انتخاب کنید...</option>
+            <option value="اول ابتدایی">اول ابتدایی</option>
+            <option value="دوم ابتدایی">دوم ابتدایی</option>
+            <option value="سوم ابتدایی">سوم ابتدایی</option>
+            <option value="چهارم ابتدایی">چهارم ابتدایی</option>
+            <option value="پنجم ابتدایی">پنجم ابتدایی</option>
+            <option value="ششم ابتدایی">ششم ابتدایی</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="custSubject">نام درس / موضوع دقیق</label>
+          <input id="custSubject" type="text" placeholder="مثلاً: ریاضی - کسرهای مساوی" />
+        </div>
+        <div class="field">
+          <label for="custDuration">مدت زمان کلاس</label>
+          <input id="custDuration" type="text" placeholder="مثلاً: ۴۵ دقیقه" />
+        </div>
+        <div class="field">
+          <label for="custLevel">سطح دانش‌آموزان</label>
+          <input id="custLevel" type="text" placeholder="مثلاً: متوسط با چند دانش‌آموز نیازمند تقویت" />
+        </div>
+        <div class="field">
+          <label for="custTools">امکانات در دسترس</label>
+          <input id="custTools" type="text" placeholder="مثلاً: تخته هوشمند، مقوا و ماژیک" />
+        </div>
+        <div class="field">
+          <label for="custOutput">شکل خروجی مطلوب</label>
+          <input id="custOutput" type="text" placeholder="مثلاً: جدول گام‌به‌گام + کاربرگ" />
+        </div>
+      </div>
+      <div class="field" style="margin-bottom:8px;">
+        <label>پیش‌نمایش پرامپت آماده کپی:</label>
+      </div>
+      <div class="preview-box" id="custPreview"></div>
+      <div style="display:flex;justify-content:flex-end;gap:8px;">
+        <button type="button" class="btn btn-primary" id="custCopyBtn">📋 کپی پرامپت شخصی‌سازی‌شده</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Note Modal -->
+  <div class="modal-backdrop" id="noteModal" role="dialog" aria-modal="true" aria-labelledby="noteModalTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="noteModalTitle">📝 یادداشت اجرایی معلم</h3>
+        <button type="button" class="icon-btn" id="noteCloseBtn" aria-label="بستن">✕</button>
+      </div>
+      <div class="field" style="margin-bottom:14px;">
+        <label for="noteTextInput">تجربه اجرا، تغییرات یا نتیجه استفاده در کلاس را بنویسید:</label>
+        <textarea id="noteTextInput" rows="4" placeholder="مثلاً: در کلاس سوم ب اجرا شد و فعالیت گروهی بسیار موفق بود..."></textarea>
+      </div>
+      <div style="display:flex;justify-content:flex-end;gap:8px;">
+        <button type="button" class="btn btn-primary" id="noteSaveBtn">ذخیره یادداشت</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+      navigator.serviceWorker.register("sw.js").catch(function () {});
+    }
+  </script>
+</body>
+</html>
